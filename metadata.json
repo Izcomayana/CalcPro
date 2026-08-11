@@ -1,0 +1,6 @@
+{
+  "name": "Advanced Calculator",
+  "description": "A production-grade web calculator app with Basic, Scientific, Expression Parser, Unit Converters, Financial & Math Tools, History, and Memory functionality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
